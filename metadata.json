@@ -1,0 +1,6 @@
+{
+  "name": "Home — Housing Development & Site Visit Booking",
+  "description": "Property development showcase and real-time site visit appointment booking platform in Devapandalam, Tamil Nadu.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
